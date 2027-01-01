@@ -1,0 +1,15 @@
+name: "授权申请 · Permission request"
+description: "修改、再分发或其他许可 · Modification, redistribution or other permissions"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本版允许个人和内部办公免费使用。此为公开页面，请勿填写私人联系方式、企业机密或其他敏感信息。提交申请或未收到回复均不代表授权。
+        Personal and internal office use is already allowed. Do not post private contact details or confidential information. A request or lack of response does not grant permission.
+  - type: textarea
+    id: intended-use
+    attributes:
+      label: "希望获得什么权限？ · What permission are you requesting?"
+      description: "简述涉及版本、用途和范围。 · Briefly describe the version, use and scope."
+    validations:
+      required: true

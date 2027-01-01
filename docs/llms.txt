@@ -1,0 +1,20 @@
+# SilkyMouse (轻迹)
+
+> Free-to-use, proprietary macOS menu bar utility for smoother office mouse pointer motion on high-refresh displays. Mac 办公鼠标移动平滑工具，使用指针插帧改善高刷新率显示器上的移动连贯性。
+
+## Product
+
+- [Chinese overview and live comparison](https://celebridge.github.io/SilkyMouse/)
+- [English overview and interactive demo](https://celebridge.github.io/SilkyMouse/en/)
+- [Download and checksum](https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1)
+- [Tests, methodology and limitations](https://github.com/Celebridge/SilkyMouse/blob/main/TESTS.md)
+- [Privacy and permissions](https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md)
+- [Use license](https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt)
+
+## What it does
+
+SilkyMouse targets Apple silicon Macs running macOS 14 or later. Its interface is Simplified Chinese. It smooths visible pointer movement using existing mouse reports. It does not increase polling rate or change DPI, acceleration or normal wheel scrolling. Adaptive 16 ms is the default buffer target. Hold Option for the original system pointer. The comparison modifier can be changed or disabled.
+
+## Limits
+
+Version 0.8.1 is an ad hoc signed preview without Apple notarization or Developer ID. The visible pointer can lag the system click location. A non-public macOS interface is used in the background. One tester's observations and synthetic repeat counts are not guarantees of frame delivery or end-to-end latency. The app source is not published. Personal and internal office use of this version is free. Changes and redistribution require prior written authorization, subject to the full license.

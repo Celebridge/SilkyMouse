@@ -1,0 +1,30 @@
+SilkyMouse 轻迹 · 免费使用许可 / Free-to-use binary license
+Version 1.0 · 2027-01-01
+Copyright © 2026–2027 Celebridge. All rights reserved except as granted below.
+
+中文版
+
+本许可适用于 Celebridge 在 https://github.com/Celebridge/SilkyMouse/releases
+发布并随附本许可的 SilkyMouse 应用及其内置资源。软件为闭源软件，版权及其他权利仍由相应权利人保留。
+
+1. 你可以免费下载、安装、运行并合理备份未经修改的官方版本。个人日常使用、受雇工作和组织内部办公均可。组织可以在其管理的设备上为内部使用安装官方版本。可以随意调整应用提供的设置。
+2. 欢迎分享官方下载链接、撰写评测、展示界面截图和引用测试结果。转载截图或数据时请注明 SilkyMouse 和原始链接。不得暗示获得官方背书。
+3. 除适用法律另有不可排除的规定或下述平台权利外，修改、改编、制作衍生版本、重新分发安装包、镜像下载、捆绑发布、转售、再许可或将本软件集成到对外提供的产品或服务中，均须事先取得权利人的书面授权。
+4. 这份许可不授予应用源代码、商标或未明确列出的权利。公开仓库中展示的网页、文档和美术资源仍保留版权。GitHub 服务条款允许的操作不受限制，包括在平台上查看与派生公开仓库。第三方权利和适用法律赋予的强制性权利不受影响。
+5. 以上使用许可适用于随附本许可的版本。未来版本可以有不同的定价或许可，不影响已获得的本版使用权。预览版按现状提供，在法律允许范围内不保证适配所有设备、持续更新或无故障。使用时请注意指针显示位置和实际点击位置可能存在短暂差异。
+
+授权联系请通过 https://github.com/Celebridge/SilkyMouse/issues 发起申请。公开留言请勿包含个人信息或商业机密。提交申请或未收到回复均不代表授权。
+
+English
+
+This license applies to SilkyMouse application binaries and their bundled resources released by Celebridge at https://github.com/Celebridge/SilkyMouse/releases with this license. The application is proprietary.
+
+1. You may download, install, run and make reasonable backup copies of the unmodified official release free of charge, including for personal use, paid work and internal business use. Organizations may install the official release on devices they manage for internal use. Changing the settings provided by the application is allowed.
+2. You may share official download links, write reviews, show screenshots and quote test results. Credit SilkyMouse and link to the original when reproducing screenshots or data. Do not imply endorsement.
+3. Unless required otherwise by applicable law or the platform rights below, modification, adaptation, derivative versions, redistribution, mirroring, bundling, resale, sublicensing and integration into products or services offered to others require prior written permission from the rights holder.
+4. No application source code rights, trademark rights or other unlisted rights are granted. Copyright in the public website, documentation and artwork is reserved. Actions permitted by GitHub's Terms of Service, including viewing and forking the public repository on GitHub, remain permitted. Third-party rights and mandatory rights under applicable law are unaffected.
+5. Future versions may carry different prices or terms without affecting the permission granted for this version. This preview is provided as is, without warranties of compatibility, continued updates or error-free operation, to the extent permitted by law. The visible pointer can briefly trail the actual click location.
+
+For permissions, open an issue at https://github.com/Celebridge/SilkyMouse/issues without including personal or confidential information. A request or lack of response does not grant permission.
+
+中文与英文表述不一致时，以中文为准。If the language versions differ, the Chinese text controls.

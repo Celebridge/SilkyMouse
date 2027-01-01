@@ -1,0 +1,30 @@
+name: "使用反馈 · Feedback"
+description: "安装、指针手感、卡顿、重影或其他体验问题 · Installation, stutter, double cursors or other observations"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的回复是公开的。只需要大致配置和复现步骤，请勿提交私人窗口、原始鼠标轨迹、设备序列号或带用户名的路径。
+        This is public. Please leave out personal information, private screenshots, raw movement logs, serial numbers and user paths.
+  - type: textarea
+    id: experience
+    attributes:
+      label: "发生了什么？ · What happened?"
+      description: "请描述操作和期望结果。如能复现，请写出步骤。 · Include the steps and expected behavior if known."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "版本与设备 · Version and hardware"
+      placeholder: "0.8.1 · M4 · macOS 27.3 · 160 Hz · USB receiver"
+  - type: input
+    id: profile
+    attributes:
+      label: "平滑方式和缓冲 · Mode and buffer"
+      placeholder: "自适应 Adaptive · 16 ms"
+  - type: textarea
+    id: context
+    attributes:
+      label: "出现条件 · When does it happen?"
+      description: "慢移、加速、急停、切换窗口、多屏，按住对照键后有无变化？ · Does it change with speed, focus, displays or the comparison key?"

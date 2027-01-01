@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hans" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SilkyMouse 轻迹 · 让 Mac 上的办公鼠标移动更顺滑</title>
+  <meta name="description" content="Mac 办公鼠标在高刷屏上移动不连贯？轻迹按显示节奏为鼠标指针插帧。逐帧比较合成轨迹，查看 MX Master 4 与 160 Hz 显示器上的测试结论，免费下载 Apple 芯片预览版。">
+  <link rel="canonical" href="https://celebridge.github.io/SilkyMouse/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://celebridge.github.io/SilkyMouse/">
+  <link rel="alternate" hreflang="en" href="https://celebridge.github.io/SilkyMouse/en/">
+  <link rel="alternate" hreflang="x-default" href="https://celebridge.github.io/SilkyMouse/">
+  <meta property="og:type" content="website"><meta property="og:title" content="SilkyMouse 轻迹 · 让 Mac 上的办公鼠标移动更顺滑">
+  <meta property="og:description" content="Mac 办公鼠标在高刷屏上移动不连贯？轻迹按显示节奏为鼠标指针插帧。逐帧比较合成轨迹，查看 MX Master 4 与 160 Hz 显示器上的测试结论，免费下载 Apple 芯片预览版。"><meta property="og:url" content="https://celebridge.github.io/SilkyMouse/">
+  <meta property="og:image" content="https://celebridge.github.io/SilkyMouse/assets/share.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/silk.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SilkyMouse","alternateName":"轻迹","description":"Mac 办公鼠标在高刷屏上移动不连贯？轻迹按显示节奏为鼠标指针插帧。逐帧比较合成轨迹，查看 MX Master 4 与 160 Hz 显示器上的测试结论，免费下载 Apple 芯片预览版。","url":"https://celebridge.github.io/SilkyMouse/","image":"https://celebridge.github.io/SilkyMouse/assets/icon.png","screenshot":"https://celebridge.github.io/SilkyMouse/assets/main-light.png","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 or later, Apple silicon","softwareVersion":"0.8.1","inLanguage":"zh-Hans","license":"https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt","downloadUrl":"https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.1/SilkyMouse-0.8.1-arm64.dmg","releaseNotes":"https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Celebridge","url":"https://github.com/Celebridge"},"isAccessibleForFree":true}</script>
+  <script src="assets/frames.js" defer></script>
+  <script src="assets/player.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <nav aria-label="主导航"><a class="brand" href="#top"><img width="42" height="42" src="assets/icon.png" alt="">SilkyMouse <span>轻迹</span></a>
+    <div><a href="#demo" class="skip">效果对照</a><a href="#tests" class="skip">测试</a><a href="#faq" class="skip">常见问题</a>
+    <a class="lang" href="en/" lang="en">English</a><a href="https://github.com/Celebridge/SilkyMouse">GitHub ↗</a></div>
+  </nav>
+  <main>
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Apple 芯片　/　最低构建目标 macOS 14</div>
+        <h1>让办公鼠标在 Mac 上<br><em>移动更顺滑</em>。</h1>
+        <p class="desc">鼠标还没报出下一个位置，屏幕已经刷新了。轻迹在两次上报之间补出指针位置，让横移和转向更连贯。按住 ⌥ 就能和系统指针对比。</p>
+        <div class="actions">
+          <a class="download" href="https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.1/SilkyMouse-0.8.1-arm64.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg>免费下载预览版</a>
+          <a class="secondary" href="#demo">逐帧看效果 ↓</a>
+        </div>
+        <div class="meta"><span>v0.8.1 · 1.5 MB · 未获 Apple 公证</span><a href="#safety">安装前须知</a></div>
+      </div>
+      <figure class="hero-img"><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="assets/main-dark.png"><img src="assets/main-light.png" alt="轻迹主界面，已选择自适应平滑 16 毫秒和 Option 对照键" width="1140" height="992"></picture></figure>
+    </header>
+    <section id="demo">
+      <div class="sectionhead">
+        <div><p class="eyebrow">同一条轨迹 · 八分之一速</p><h2>看清每一步怎么走</h2></div>
+        <p>上方保持最近一次上报的位置，下方显示轻迹算出的指针位置。暂停后逐帧看，留意点的间距和两个箭头的时间差。</p>
+      </div>
+      <div id="player" data-scene="sweep">
+        <div class="toolbar">
+          <div class="selector" id="scene" role="group" aria-label="鼠标动作">
+            <button value="sweep" aria-pressed="true">匀速横移</button><button value="aim" aria-pressed="false">慢速斜移</button><button value="response" aria-pressed="false">起步加速</button>
+          </div>
+          <div class="selector" id="buffer" role="group" aria-label="自适应平滑缓冲">
+            <button value="8" aria-pressed="false">8 ms</button><button value="16" aria-pressed="true">16 ms</button><button value="24" aria-pressed="false">24 ms</button>
+          </div>
+        </div>
+        <div class="lane" id="reference"><div><strong>系统参考</strong><small>最新位置</small></div><svg aria-hidden="true" focusable="false"><path class="track"/><path class="dots"/><g><path d="M0 0 L2 24 Q2 26 4 24 L9 19 L14 29 Q15 30 16 29 L20 27 Q21 26 20 25 L15 17 L23 17 Q25 17 23 15 L2 0 Q0 -1 0 0Z"/></g></svg><div class="readout"><small>位置重复 </small><output>—</output></div></div>
+        <div class="lane" id="output"><div><strong>SilkyMouse</strong><small>自适应 <span id="delay">16 ms</span></small></div><svg aria-hidden="true" focusable="false"><path class="track"/><path class="dots"/><g><path d="M0 0 L2 24 Q2 26 4 24 L9 19 L14 29 Q15 30 16 29 L20 27 Q21 26 20 25 L15 17 L23 17 Q25 17 23 15 L2 0 Q0 -1 0 0Z"/></g></svg><div class="readout"><small>位置重复 </small><output>—</output></div></div>
+        <div class="playbar">
+          <button class="play" id="play">播放</button><button class="step" id="back" aria-label="上一帧">←</button><button class="step" id="next" aria-label="下一帧">→</button>
+          <input id="seek" type="range" min="0" max="96" step="1" value="0" aria-label="逐帧拖动">
+          <output id="index" aria-live="off">0 / 96</output><output id="time" aria-live="off">0 ms</output>
+        </div>
+        <noscript><style>.playbar,.toolbar,.lane{display:none}</style><img src="assets/compare.gif" alt="模拟移动对照"></noscript>
+      </div>
+      <span hidden id="clip-sweep">横移 850 点/秒，平均 125 Hz 上报。</span>
+      <span hidden id="clip-aim">斜移约 99 点/秒，上报间隔 4.8–23 ms。</span>
+      <span hidden id="clip-response">从静止起步，加速，短停 32 ms 后重启。停住时位置重复属于正常现象。</span>
+      <p class="note player-note"><span id="clip-note"></span> 合成输入 · 160 Hz 模拟 · 2 倍像素网格。右侧为整段节选的位置重复次数 / 相邻帧对，实际播放受浏览器刷新率影响。</p>
+    </section>
+    <section id="tests" class="findings">
+      <div><div class="eyebrow">实机体验与模拟结果</div>
+        <h2>平稳和跟手，<br>怎么取舍？</h2>
+        <p class="body">一位使用者在 M4 Mac、MX Master 4 和 160 Hz 屏幕上试用，觉得 16 ms 适合办公。匀速横移模拟里，位置重复减少了，指针相对理想轨迹的中位滞后也从 4.0 增到了 16.2 ms。</p>
+        <a class="secondary" href="https://github.com/Celebridge/SilkyMouse/blob/main/TESTS.md">查看完整测试方法与局限 ↗</a>
+      </div>
+      <div class="summary">
+        <table aria-label="相同像素位置的相邻帧对">
+          <thead><tr><th>完整模拟</th><th>系统参考</th><th>轻迹 16 ms</th></tr></thead>
+          <tbody><tr><td>匀速横移</td><td>82 / 320</td><td>0 / 320</td></tr><tr><td>慢速斜移</td><td>170 / 384</td><td>12 / 384</td></tr><tr><td>转向急停</td><td>119 / 264</td><td>7 / 264</td></tr></tbody>
+        </table>
+        <p class="note">表中统计完整测量区间，与上方节选时长不同。重复位置不能换算成屏幕掉帧率。</p>
+      </div>
+    </section>
+    <section class="install">
+      <figure><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="assets/more-dark.png"><img src="assets/more-light.png" alt="更多设置含平滑方式、可选拇指抓取和诊断工具" width="1140" height="1168"></picture></figure>
+      <div><div class="eyebrow">上手指南</div><h2>先用默认档试一分钟</h2>
+        <ol class="steps">
+          <li><h3>从「应用程序」打开</h3><p>把 DMG 里的 SilkyMouse.app 拖到「应用程序」。启动后在菜单栏找到指针图标。</p></li>
+          <li><h3>同一个窗口里，来回移几次</h3><p>自适应 16 ms 已开启。按住 ⌥ Option 对比原生，松开恢复。也可以换成 Control、Shift、Command 或两种组合键。</p></li>
+          <li><h3>小目标先停稳再点</h3><p>点击、选字、拖动仍按系统坐标生效。嫌慢就试 8 ms，需要更平稳就试 24 ms。</p></li>
+        </ol>
+      </div>
+    </section>
+    <section id="faq" class="details"><h2>常见问题</h2>
+      <details open id="safety"><summary>macOS 提醒无法验证开发者，怎么办？</summary>
+        <p>预览版只有临时签名，尚无 Developer ID 签名和 Apple 公证。请从官方发布页下载，并核对 SHA-256。若文件损坏、来源不明或系统报告恶意软件，请勿运行。请保持系统安全保护开启。 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明 ↗</a></p>
+        <p><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1">SilkyMouse-0.8.1-arm64.dmg ↗</a><br><code>SHA-256  1d00385c1c055afc912b774cddb4f91376dccd8fc4908174a16743b5ad32418f</code></p>
+      </details>
+      <details><summary>会修改鼠标速度、加速度或滚轮吗？</summary><p>轻迹只平滑自由移动时的指针显示，鼠标 DPI、回报率、系统加速度和普通滚轮设置保持不变。可选的「拇指抓取」需单独开启。</p></details>
+      <details><summary>需要哪些权限？会记录鼠标轨迹吗？</summary><p>平滑功能不需要辅助功能或录屏权限。应用在本机运行，不保存鼠标轨迹，不记录键入内容。只有可选的拇指抓取需要辅助功能。 <a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md">了解隐私与卸载 ↗</a></p></details>
+      <details><summary>支持哪些电脑？</summary><p>当前下载版面向 Apple 芯片和 macOS 14 及以上系统。主要在 M4 Mac 和 160 Hz 显示器上测试。后台指针替换使用 macOS 非公开接口，系统更新、多屏或远程桌面可能影响效果。异常时请从菜单栏暂停或退出。</p></details>
+      <details><summary>在公司办公能免费用吗？</summary><p>可以。本版允许个人和组织内部免费使用。应用闭源，修改、捆绑、转售或再分发需事先取得书面授权。 <a href="https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt">查看许可 ↗</a></p></details>
+    </section>
+  </main>
+  <footer><span>© 2026–2027 Celebridge · SilkyMouse</span><div><a href="https://github.com/Celebridge/SilkyMouse/issues/new/choose">反馈与授权</a><a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md">隐私</a><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1">发布记录</a><a href="#top">回到顶部 ↑</a></div></footer>
+</div>
+</body>
+</html>

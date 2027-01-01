@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SilkyMouse · Smoother mouse movement on Mac</title>
+  <meta name="description" content="SilkyMouse smooths pointer movement on macOS for everyday office mice on high-refresh displays. Compare synthetic frames, read our MX Master 4 test notes and get the free Apple silicon preview.">
+  <link rel="canonical" href="https://celebridge.github.io/SilkyMouse/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://celebridge.github.io/SilkyMouse/">
+  <link rel="alternate" hreflang="en" href="https://celebridge.github.io/SilkyMouse/en/">
+  <link rel="alternate" hreflang="x-default" href="https://celebridge.github.io/SilkyMouse/">
+  <meta property="og:type" content="website"><meta property="og:title" content="SilkyMouse · Smoother mouse movement on Mac">
+  <meta property="og:description" content="SilkyMouse smooths pointer movement on macOS for everyday office mice on high-refresh displays. Compare synthetic frames, read our MX Master 4 test notes and get the free Apple silicon preview."><meta property="og:url" content="https://celebridge.github.io/SilkyMouse/en/">
+  <meta property="og:image" content="https://celebridge.github.io/SilkyMouse/assets/share.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/silk.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SilkyMouse","alternateName":"轻迹","description":"SilkyMouse smooths pointer movement on macOS for everyday office mice on high-refresh displays. Compare synthetic frames, read our MX Master 4 test notes and get the free Apple silicon preview.","url":"https://celebridge.github.io/SilkyMouse/en/","image":"https://celebridge.github.io/SilkyMouse/assets/icon.png","screenshot":"https://celebridge.github.io/SilkyMouse/assets/main-light.png","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 or later, Apple silicon","softwareVersion":"0.8.1","inLanguage":"zh-Hans","license":"https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt","downloadUrl":"https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.1/SilkyMouse-0.8.1-arm64.dmg","releaseNotes":"https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Celebridge","url":"https://github.com/Celebridge"},"isAccessibleForFree":true}</script>
+  <script src="../assets/frames.js" defer></script>
+  <script src="../assets/player.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <nav aria-label="Main"><a class="brand" href="#top"><img width="42" height="42" src="../assets/icon.png" alt="">SilkyMouse <span>轻迹</span></a>
+    <div><a href="#demo" class="skip">Compare</a><a href="#tests" class="skip">Tests</a><a href="#faq" class="skip">FAQ</a>
+    <a class="lang" href="../" lang="zh-Hans">简中</a><a href="https://github.com/Celebridge/SilkyMouse">GitHub ↗</a></div>
+  </nav>
+  <main>
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Apple silicon　/　macOS 14+ target</div>
+        <h1><em>Smoother</em> mouse<br>movement on Mac.</h1>
+        <p class="desc">Your display can refresh faster than your office mouse reports movement. SilkyMouse draws intermediate cursor positions. Hold Option to compare with the system pointer.</p>
+        <div class="actions">
+          <a class="download" href="https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.1/SilkyMouse-0.8.1-arm64.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg>Download preview</a>
+          <a class="secondary" href="#demo">Compare frames ↓</a>
+        </div>
+        <div class="meta"><span>v0.8.1 · 1.5 MB · Not notarized</span><a href="#safety">Before installing</a></div>
+      </div>
+      <figure class="hero-img"><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="../assets/main-dark.png"><img src="../assets/main-light.png" alt="SilkyMouse in Simplified Chinese with Adaptive 16 ms and the Option comparison key" width="1140" height="992"></picture></figure>
+    </header>
+    <section id="demo">
+      <div class="sectionhead">
+        <div><p class="eyebrow">SAME INPUT · 1/8 SPEED</p><h2>Watch each step</h2></div>
+        <p>The top track holds the latest report. The lower track shows SilkyMouse. Pause and step forward to inspect the spacing and the small delay.</p>
+      </div>
+      <div id="player" data-scene="sweep">
+        <div class="toolbar">
+          <div class="selector" id="scene" role="group" aria-label="Motion">
+            <button value="sweep" aria-pressed="true">Sweep</button><button value="aim" aria-pressed="false">Slow aim</button><button value="response" aria-pressed="false">Speed up</button>
+          </div>
+          <div class="selector" id="buffer" role="group" aria-label="Adaptive buffer">
+            <button value="8" aria-pressed="false">8 ms</button><button value="16" aria-pressed="true">16 ms</button><button value="24" aria-pressed="false">24 ms</button>
+          </div>
+        </div>
+        <div class="lane" id="reference"><div><strong>Reference</strong><small>Latest report</small></div><svg aria-hidden="true" focusable="false"><path class="track"/><path class="dots"/><g><path d="M0 0 L2 24 Q2 26 4 24 L9 19 L14 29 Q15 30 16 29 L20 27 Q21 26 20 25 L15 17 L23 17 Q25 17 23 15 L2 0 Q0 -1 0 0Z"/></g></svg><div class="readout"><small>Repeats </small><output>—</output></div></div>
+        <div class="lane" id="output"><div><strong>SilkyMouse</strong><small>Adaptive <span id="delay">16 ms</span></small></div><svg aria-hidden="true" focusable="false"><path class="track"/><path class="dots"/><g><path d="M0 0 L2 24 Q2 26 4 24 L9 19 L14 29 Q15 30 16 29 L20 27 Q21 26 20 25 L15 17 L23 17 Q25 17 23 15 L2 0 Q0 -1 0 0Z"/></g></svg><div class="readout"><small>Repeats </small><output>—</output></div></div>
+        <div class="playbar">
+          <button class="play" id="play">Play</button><button class="step" id="back" aria-label="Previous frame">←</button><button class="step" id="next" aria-label="Next frame">→</button>
+          <input id="seek" type="range" min="0" max="96" step="1" value="0" aria-label="Scrub through frames">
+          <output id="index" aria-live="off">0 / 96</output><output id="time" aria-live="off">0 ms</output>
+        </div>
+        <noscript><style>.playbar,.toolbar,.lane{display:none}</style><img src="../assets/compare-en.gif" alt="Simulated motion comparison"></noscript>
+      </div>
+      <span hidden id="clip-sweep">850 pt/s horizontal motion, averaging 125 reports per second.</span>
+      <span hidden id="clip-aim">Diagonal motion at about 99 pt/s with 4.8–23 ms between reports.</span>
+      <span hidden id="clip-response">Start from rest, accelerate, pause for 32 ms and restart. Repeats during rest are expected.</span>
+      <p class="note player-note"><span id="clip-note"></span> Synthetic input at 160 Hz on a 2× grid. Counts show repeated positions / adjacent pairs for the full excerpt. Playback depends on your browser.</p>
+    </section>
+    <section id="tests" class="findings">
+      <div><div class="eyebrow">OBSERVATIONS & SIMULATION</div>
+        <h2>Continuity or responsiveness?</h2>
+        <p class="body">One tester found 16 ms comfortable on an M4 Mac with an MX Master 4 and a 160 Hz display. In the simulated sweep, repeated positions decreased and median lag relative to the ideal path rose from 4.0 to 16.2 ms.</p>
+        <a class="secondary" href="https://github.com/Celebridge/SilkyMouse/blob/main/TESTS.md#english">Read the full test notes ↗</a>
+      </div>
+      <div class="summary">
+        <table aria-label="Repeated positions per pair of samples">
+          <thead><tr><th>Full run</th><th>Reference</th><th>Adaptive 16 ms</th></tr></thead>
+          <tbody><tr><td>Sweep</td><td>82 / 320</td><td>0 / 320</td></tr><tr><td>Slow aim</td><td>170 / 384</td><td>12 / 384</td></tr><tr><td>Turn & stop</td><td>119 / 264</td><td>7 / 264</td></tr></tbody>
+        </table>
+        <p class="note">The full measurement windows differ from the excerpts above. Repeated positions cannot tell us how many frames a screen dropped.</p>
+      </div>
+    </section>
+    <section class="install">
+      <figure><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="../assets/more-dark.png"><img src="../assets/more-light.png" alt="The More tab, with algorithm options, button-7 panning and diagnostics" width="1140" height="1168"></picture></figure>
+      <div><div class="eyebrow">GET STARTED</div><h2>Try it for a minute</h2>
+        <ol class="steps">
+          <li><h3>Open from Applications</h3><p>Drag SilkyMouse.app from the DMG into Applications. Launch it and look for the pointer in the menu bar. The interface is in Simplified Chinese.</p></li>
+          <li><h3>Compare in the same window</h3><p>Adaptive 16 ms is on by default. Hold Option to compare and release to resume. Select Control, Shift, Command or one of two combinations if preferred.</p></li>
+          <li><h3>Let it settle before clicking</h3><p>Clicks, selections and drags use the system position. Try 8 ms for quicker response or 24 ms for more buffering.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section id="faq" class="details"><h2>Frequently asked questions</h2>
+      <details open id="safety"><summary>What if macOS cannot verify the developer?</summary>
+        <p>The preview is ad hoc signed, without a Developer ID signature or Apple notarization. Use the official release and verify the SHA-256. Keep system protections on. If the file is damaged, its origin is unclear or macOS reports malware, do not run it. <a href="https://support.apple.com/en-us/102445">Apple guidance ↗</a></p>
+        <p><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1">SilkyMouse-0.8.1-arm64.dmg ↗</a><br><code>SHA-256  1d00385c1c055afc912b774cddb4f91376dccd8fc4908174a16743b5ad32418f</code></p>
+      </details>
+      <details><summary>Does it change speed, acceleration or scrolling?</summary><p>SilkyMouse smooths the visible pointer during free movement. Mouse DPI, polling rate, acceleration and regular wheel settings stay the same. Optional button-7 panning is separate.</p></details>
+      <details><summary>Does it record my mouse or need permissions?</summary><p>The app runs offline, without recording typed text or mouse paths. Smoothing needs no Screen Recording or Accessibility grant. Optional panning needs Accessibility. <a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md#english">Privacy and removal ↗</a></p></details>
+      <details><summary>Which Macs does it support?</summary><p>The preview targets Apple silicon and macOS 14 or later. Testing focused on an M4 Mac with a 160 Hz display. Replacing the cursor in the background relies on a non-public macOS interface. OS updates, multiple displays or remote desktops may affect it. Pause or quit if you notice problems.</p></details>
+      <details><summary>Can I use it at work?</summary><p>Yes. Personal and internal office use of this preview is free. The app is proprietary. Changes, bundling, resale or redistribution require prior written permission. <a href="https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt">License ↗</a></p></details>
+    </section>
+  </main>
+  <footer><span>© 2026–2027 Celebridge · SilkyMouse</span><div><a href="https://github.com/Celebridge/SilkyMouse/issues/new/choose">Feedback</a><a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md#english">Privacy</a><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1">Release notes</a><a href="#top">Top ↑</a></div></footer>
+</div>
+</body>
+</html>
