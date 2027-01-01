@@ -6,7 +6,7 @@
 
 - [Chinese overview and live comparison](https://celebridge.github.io/SilkyMouse/)
 - [English overview and interactive demo](https://celebridge.github.io/SilkyMouse/en/)
-- [Download and checksum](https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1)
+- [Download and checksum](https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.2)
 - [Tests, methodology and limitations](https://github.com/Celebridge/SilkyMouse/blob/main/TESTS.md)
 - [Privacy and permissions](https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md)
 - [Use license](https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt)
@@ -15,6 +15,10 @@
 
 SilkyMouse targets Apple silicon Macs running macOS 14 or later. Its interface is Simplified Chinese. It smooths visible pointer movement using existing mouse reports. It does not increase polling rate or change DPI, acceleration or normal wheel scrolling. Adaptive 16 ms is the default buffer target. Hold Option for the original system pointer. The comparison modifier can be changed or disabled.
 
+## Button panning in 0.8.2
+
+Button panning is optional and disabled by default. Under 更多 → 按键抓取, press 识别按键 and click the intended middle or side mouse button in the settings window. The manual choices are buttons 3–32. The same number applies across devices. Button 7 is preselected. Global panning requires Accessibility permission, which may need renewal after updating. Single taps on the selected button are consumed while active. Panning preserves the regular scroll wheel.
+
 ## Limits
 
-Version 0.8.1 is an ad hoc signed preview without Apple notarization or Developer ID. The visible pointer can lag the system click location. A non-public macOS interface is used in the background. One tester's observations and synthetic repeat counts are not guarantees of frame delivery or end-to-end latency. The app source is not published. Personal and internal office use of this version is free. Changes and redistribution require prior written authorization, subject to the full license.
+Version 0.8.2 is an ad hoc signed preview without Apple notarization or Developer ID. The visible pointer can lag the system click location. A non-public macOS interface is used in the background. One tester's observations and synthetic repeat counts are not guarantees of frame delivery or end-to-end latency. The app source is not published. Personal and internal office use of this version is free. Changes and redistribution require prior written authorization, subject to the full license.

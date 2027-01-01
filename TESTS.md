@@ -4,6 +4,23 @@
 
 **结论**　同一串鼠标上报放到 160 Hz 的时间轴上，自适应 16 ms 让相邻位置重复得更少，代价是视觉上的跟随延迟。实机短测中，一位使用者认为日常办公可以接受。我们还没有其他机型上的系统性结论。
 
+<a id="panning"></a>
+
+## 0.8.2 按键抓取
+
+在 M4 Mac mini、MX Master 4 USB 接收器和 Mos 4.4.1 同时运行的环境中，旧版识别到了 7 号键和拖动，测试网格却没有收到滚动。我们在同一网格中连续做了四段各 3 秒的手动拖动，只在第 2、4 段把轻迹生成的滚动标为连续滚动序列。未更改其他鼠标工具的设置。
+
+| 测试段 | 应用生成的滚动事件 | 网格收到的有效滚动 |
+| --- | ---: | ---: |
+| 1 · 原标记 | 189 | 0 |
+| 2 · 新标记 | 199 | 197 |
+| 3 · 原标记 | 159 | 0 |
+| 4 · 新标记 | 149 | 149 |
+
+**安装 0.8.2 后的独立复测**　不再使用临时标记调整。10 秒内系统层观测到 1,024 次来自轻迹的滚动，测试网格收到 1,020 次有效滚动，745 次同时包含横纵位移。使用者确认拖动恢复正常，识别按钮也正确识别了原来的 7 号键。输入和接收处的计数口径不同，系统可以合并相邻滚动。该结果不代表所有鼠标、应用或驱动的送达比例，也不能归因于某一款第三方软件。
+
+按住后暂停再继续的行为另用模拟事件验证，未从实机复测中分离出足够长的按住静止段。30 个编号的路由和选择保存、切窗取消、按住时改键、主按键及普通滚轮透传均有自动化检查。真实设备仅核对了上述鼠标。
+
 ## 1. 实机观察
 
 测试环境为配备 M4 的 Mac mini、macOS 27.3、160 Hz 显示器、2 倍缩放、罗技 MX Master 4 和 USB 接收器。下面是 0.8.0 阶段的记录。0.8.1 保留了这一版的平滑算法，调整了默认配置、设置窗口、原生对照键和公开分发方式。
@@ -18,7 +35,7 @@
 
 ## 2. 合成回放
 
-使用 0.8.1 随附的四条合成轨迹。上方轨道保持当时最新到达的鼠标位置，下方轨道为引擎的实际输出。两轨都在 160 Hz 采样，使用同一时刻、同一输入和同一 2 倍像素网格。所有模拟数据均在打包前计算。
+使用 0.8.1 和 0.8.2 随附的同一组四条合成轨迹。上方轨道保持当时最新到达的鼠标位置，下方轨道为引擎的实际输出。两轨都在 160 Hz 采样，使用同一时刻、同一输入和同一 2 倍像素网格。所有模拟数据均在打包前计算。
 
 | 动作 | 纳入统计的区间 | 有效帧对 | 系统参考重复 | 自适应 16 ms 重复 |
 | --- | ---: | ---: | ---: | ---: |
@@ -54,6 +71,8 @@
 ### English
 
 [English home](README.en.md) · [Interactive comparison](https://celebridge.github.io/SilkyMouse/en/#demo)
+
+**Button panning in 0.8.2.** With an MX Master 4 receiver and Mos 4.4.1 running, four alternating three-second passes in the same grid produced 0 of 189, 197 of 199, 0 of 159 and 149 of 149 effective scroll events. The only change in passes two and four was the continuous-scroll marker on SilkyMouse output. No other app settings changed. In a separate 10-second run of the installed build, the grid received 1,020 effective scroll events, 745 with both axes, while 1,024 were observed at the system layer. Different stages can coalesce events. The user confirmed restored panning and successful detection of button 7. Simulated tests cover buttons 3–32 and resuming after a pause. These results do not establish compatibility with every device or app.
 
 **On-device observation.** A single user compared two randomized 13-second passes on an M4 Mac mini, macOS 27.3, 160 Hz, 2× scaling and an MX Master 4 with USB receiver. Both passes used Adaptive 16 ms. They reported no clear preference between 0.7.1 and 0.8.0. Version 0.8.1 keeps the 0.8.0 motion algorithm.
 

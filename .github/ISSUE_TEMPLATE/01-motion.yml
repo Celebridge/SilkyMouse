@@ -17,7 +17,7 @@ body:
     id: environment
     attributes:
       label: "版本与设备 · Version and hardware"
-      placeholder: "0.8.1 · M4 · macOS 27.3 · 160 Hz · USB receiver"
+      placeholder: "0.8.2 · M4 · macOS 27.3 · 160 Hz · USB receiver"
   - type: input
     id: profile
     attributes:
@@ -28,3 +28,8 @@ body:
     attributes:
       label: "出现条件 · When does it happen?"
       description: "慢移、加速、急停、切换窗口、多屏，按住对照键后有无变化？ · Does it change with speed, focus, displays or the comparison key?"
+  - type: input
+    id: grab
+    attributes:
+      label: "按键抓取（选填） · Button panning (optional)"
+      description: "识别出的键号、平移网格是否移动、是否同时运行滚轮工具。 · Detected button, grid behavior and any wheel utilities."

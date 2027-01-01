@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="../assets/icon.png">
   <link rel="stylesheet" href="../assets/silk.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SilkyMouse","alternateName":"轻迹","description":"SilkyMouse smooths pointer movement on macOS for everyday office mice on high-refresh displays. Compare synthetic frames, read our MX Master 4 test notes and get the free Apple silicon preview.","url":"https://celebridge.github.io/SilkyMouse/en/","image":"https://celebridge.github.io/SilkyMouse/assets/icon.png","screenshot":"https://celebridge.github.io/SilkyMouse/assets/main-light.png","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 or later, Apple silicon","softwareVersion":"0.8.1","inLanguage":"zh-Hans","license":"https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt","downloadUrl":"https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.1/SilkyMouse-0.8.1-arm64.dmg","releaseNotes":"https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Celebridge","url":"https://github.com/Celebridge"},"isAccessibleForFree":true}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SilkyMouse","alternateName":"轻迹","description":"SilkyMouse smooths pointer movement on macOS for everyday office mice on high-refresh displays. Compare synthetic frames, read our MX Master 4 test notes and get the free Apple silicon preview.","url":"https://celebridge.github.io/SilkyMouse/en/","image":"https://celebridge.github.io/SilkyMouse/assets/icon.png","screenshot":"https://celebridge.github.io/SilkyMouse/assets/main-light.png","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS 14 or later, Apple silicon","softwareVersion":"0.8.2","inLanguage":"zh-Hans","license":"https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt","downloadUrl":"https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.2/SilkyMouse-0.8.2-arm64.dmg","releaseNotes":"https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.2","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Celebridge","url":"https://github.com/Celebridge"},"isAccessibleForFree":true}</script>
   <script src="../assets/frames.js" defer></script>
   <script src="../assets/player.js" defer></script>
 </head>
@@ -33,10 +33,10 @@
         <h1><em>Smoother</em> mouse<br>movement on Mac.</h1>
         <p class="desc">Your display can refresh faster than your office mouse reports movement. SilkyMouse draws intermediate cursor positions. Hold Option to compare with the system pointer.</p>
         <div class="actions">
-          <a class="download" href="https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.1/SilkyMouse-0.8.1-arm64.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg>Download preview</a>
+          <a class="download" href="https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.2/SilkyMouse-0.8.2-arm64.dmg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg>Download preview</a>
           <a class="secondary" href="#demo">Compare frames ↓</a>
         </div>
-        <div class="meta"><span>v0.8.1 · 1.5 MB · Not notarized</span><a href="#safety">Before installing</a></div>
+        <div class="meta"><span>v0.8.2 · 1.5 MB · Not notarized</span><a href="#safety">Before installing</a></div>
       </div>
       <figure class="hero-img"><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="../assets/main-dark.png"><img src="../assets/main-light.png" alt="SilkyMouse in Simplified Chinese with Adaptive 16 ms and the Option comparison key" width="1140" height="992"></picture></figure>
     </header>
@@ -83,27 +83,29 @@
       </div>
     </section>
     <section class="install">
-      <figure><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="../assets/more-dark.png"><img src="../assets/more-light.png" alt="The More tab, with algorithm options, button-7 panning and diagnostics" width="1140" height="1168"></picture></figure>
+      <figure><picture class="shot"><source media="(prefers-color-scheme: dark)" srcset="../assets/more-dark.png"><img src="../assets/more-light.png" alt="The More tab, with algorithm options, customizable button panning and diagnostics" width="1140" height="1168"></picture></figure>
       <div><div class="eyebrow">GET STARTED</div><h2>Try it for a minute</h2>
         <ol class="steps">
           <li><h3>Open from Applications</h3><p>Drag SilkyMouse.app from the DMG into Applications. Launch it and look for the pointer in the menu bar. The interface is in Simplified Chinese.</p></li>
           <li><h3>Compare in the same window</h3><p>Adaptive 16 ms is on by default. Hold Option to compare and release to resume. Select Control, Shift, Command or one of two combinations if preferred.</p></li>
           <li><h3>Let it settle before clicking</h3><p>Clicks, selections and drags use the system position. Try 8 ms for quicker response or 24 ms for more buffering.</p></li>
+          <li><h3>Pan with a middle or side button</h3><p>In 更多 → 按键抓取, select 识别按键 and press the button inside the window, or pick 3–32 manually. After enabling Accessibility, hold to pan. Single taps have no action.</p></li>
         </ol>
       </div>
     </section>
     <section id="faq" class="details"><h2>Frequently asked questions</h2>
       <details open id="safety"><summary>What if macOS cannot verify the developer?</summary>
         <p>The preview is ad hoc signed, without a Developer ID signature or Apple notarization. Use the official release and verify the SHA-256. Keep system protections on. If the file is damaged, its origin is unclear or macOS reports malware, do not run it. <a href="https://support.apple.com/en-us/102445">Apple guidance ↗</a></p>
-        <p><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1">SilkyMouse-0.8.1-arm64.dmg ↗</a><br><code>SHA-256  1d00385c1c055afc912b774cddb4f91376dccd8fc4908174a16743b5ad32418f</code></p>
+        <p><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.2">SilkyMouse-0.8.2-arm64.dmg ↗</a><br><code>SHA-256  82278407acb2925da1ec0b5616c4886c48733601e80b30cf14e2f118b03d0f5b</code></p>
       </details>
-      <details><summary>Does it change speed, acceleration or scrolling?</summary><p>SilkyMouse smooths the visible pointer during free movement. Mouse DPI, polling rate, acceleration and regular wheel settings stay the same. Optional button-7 panning is separate.</p></details>
+      <details><summary>Does it change speed, acceleration or scrolling?</summary><p>SilkyMouse smooths the visible pointer during free movement. Mouse DPI, polling rate, acceleration and regular wheel settings stay the same. Optional customizable button panning is separate.</p></details>
       <details><summary>Does it record my mouse or need permissions?</summary><p>The app runs offline, without recording typed text or mouse paths. Smoothing needs no Screen Recording or Accessibility grant. Optional panning needs Accessibility. <a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md#english">Privacy and removal ↗</a></p></details>
+      <details><summary>Why did panning stop after an update?</summary><p>Check the switch in 更多. macOS may need a new Accessibility grant for the updated app. Verify the button number and try the grid in 试手感 → 平移试手感. Vendor software can turn a mouse button into a shortcut. <a href="https://github.com/Celebridge/SilkyMouse/blob/main/TESTS.md#english">See the test results ↗</a></p></details>
       <details><summary>Which Macs does it support?</summary><p>The preview targets Apple silicon and macOS 14 or later. Testing focused on an M4 Mac with a 160 Hz display. Replacing the cursor in the background relies on a non-public macOS interface. OS updates, multiple displays or remote desktops may affect it. Pause or quit if you notice problems.</p></details>
       <details><summary>Can I use it at work?</summary><p>Yes. Personal and internal office use of this preview is free. The app is proprietary. Changes, bundling, resale or redistribution require prior written permission. <a href="https://github.com/Celebridge/SilkyMouse/blob/main/LICENSE.txt">License ↗</a></p></details>
     </section>
   </main>
-  <footer><span>© 2026–2027 Celebridge · SilkyMouse</span><div><a href="https://github.com/Celebridge/SilkyMouse/issues/new/choose">Feedback</a><a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md#english">Privacy</a><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.1">Release notes</a><a href="#top">Top ↑</a></div></footer>
+  <footer><span>© 2026–2027 Celebridge · SilkyMouse</span><div><a href="https://github.com/Celebridge/SilkyMouse/issues/new/choose">Feedback</a><a href="https://github.com/Celebridge/SilkyMouse/blob/main/PRIVACY.md#english">Privacy</a><a href="https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.2">Release notes</a><a href="#top">Top ↑</a></div></footer>
 </div>
 </body>
 </html>
