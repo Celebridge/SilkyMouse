@@ -4,6 +4,24 @@
 
 **结论**　同一串鼠标上报放到 160 Hz 的时间轴上，自适应 16 ms 让相邻位置重复得更少，代价是视觉上的跟随延迟。实机短测中，一位使用者认为日常办公可以接受。我们还没有其他机型上的系统性结论。
 
+<a id="window-level"></a>
+
+## 0.8.3 指针与浮窗
+
+平滑指针的透明窗口改用 macOS 公开的最高窗口层级，仍然不接收点击、不抢焦点。只在创建窗口时设置层级。运动算法、缓冲、按键抓取和点击坐标没有改变。
+
+在同一台 M4 Mac mini 上使用 macOS 27.3、160 Hz 和自适应 16 ms。先用两张测试窗口核对前后顺序，再由使用者实际移动鼠标。模拟浮窗的层级高于旧版指针窗口、低于新版。改动后两者的前后顺序反转。同为最高层时，新打开的窗口仍可能排在前面。
+
+| 临时测试程序显示的界面 | 使用者观察 | 整段绘制计数 |
+| --- | --- | ---: |
+| 模拟置顶窗和按钮 | 箭头始终可见 | 2,220 |
+| macOS 右上角通知授权横幅 | 箭头可见 | 1,091 |
+| macOS 居中授权框 | 箭头仍可能被遮住或闪动 | 1,250 |
+
+三次测试都没有报告绘制失败。计数覆盖每段测试期间的移动，不能直接说明最终屏幕是否显示了每一帧。系统请求由临时测试程序发起，发行版不会申请通知或日历权限。
+
+**遇到遮挡时**，先停稳鼠标，等系统指针恢复后再点。必要时从菜单栏选择「全部暂停」，处理完弹窗后恢复。
+
 <a id="panning"></a>
 
 ## 0.8.2 按键抓取
@@ -35,7 +53,7 @@
 
 ## 2. 合成回放
 
-使用 0.8.1 和 0.8.2 随附的同一组四条合成轨迹。上方轨道保持当时最新到达的鼠标位置，下方轨道为引擎的实际输出。两轨都在 160 Hz 采样，使用同一时刻、同一输入和同一 2 倍像素网格。所有模拟数据均在打包前计算。
+0.8.1 至 0.8.3 随附同一组四条合成轨迹。上方轨道保持当时最新到达的鼠标位置，下方轨道为引擎的实际输出。两轨都在 160 Hz 采样，使用同一时刻、同一输入和同一 2 倍像素网格。所有模拟数据均在打包前计算。
 
 | 动作 | 纳入统计的区间 | 有效帧对 | 系统参考重复 | 自适应 16 ms 重复 |
 | --- | ---: | ---: | ---: | ---: |
@@ -71,6 +89,10 @@
 ### English
 
 [English home](README.en.md) · [Interactive comparison](https://celebridge.github.io/SilkyMouse/en/#demo)
+
+**Cursor visibility in 0.8.3.** The click-through pointer panel now uses the highest public macOS window level. The movement algorithm and button panning are unchanged. In tests with Adaptive 16 ms on a 160 Hz M4 Mac mini running macOS 27.3, the pointer stayed visible over a simulated floating window and the notification permission banner. It could still disappear or flicker over a centered system permission dialog. Another window at the same level can also appear above it. The app reported zero drawing failures in all three sessions, which does not prove final visibility. Only temporary test utilities requested system prompts. SilkyMouse does not request notification or calendar access.
+
+If the pointer is hard to see, stop moving and wait for the system pointer, or use 全部暂停 in the menu bar before interacting with a prompt.
 
 **Button panning in 0.8.2.** With an MX Master 4 receiver and Mos 4.4.1 running, four alternating three-second passes in the same grid produced 0 of 189, 197 of 199, 0 of 159 and 149 of 149 effective scroll events. The only change in passes two and four was the continuous-scroll marker on SilkyMouse output. No other app settings changed. In a separate 10-second run of the installed build, the grid received 1,020 effective scroll events, 745 with both axes, while 1,024 were observed at the system layer. Different stages can coalesce events. The user confirmed restored panning and successful detection of button 7. Simulated tests cover buttons 3–32 and resuming after a pause. These results do not establish compatibility with every device or app.
 

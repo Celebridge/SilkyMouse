@@ -17,7 +17,7 @@ body:
     id: environment
     attributes:
       label: "版本与设备 · Version and hardware"
-      placeholder: "0.8.2 · M4 · macOS 27.3 · 160 Hz · USB receiver"
+      placeholder: "0.8.3 · M4 · macOS 27.3 · 160 Hz · USB receiver"
   - type: input
     id: profile
     attributes:

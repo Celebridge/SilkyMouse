@@ -4,7 +4,7 @@
 
 SilkyMouse is a macOS menu bar app for **smoother cursor motion with an everyday office mouse**, especially on a high-refresh-rate display. If the screen refreshes between mouse reports, it can show the same pointer position twice. SilkyMouse draws intermediate positions during free movement. Your mouse polling rate, DPI, system acceleration and normal scroll wheel settings stay unchanged.
 
-**[Download SilkyMouse 0.8.2 preview for Apple silicon](https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.2/SilkyMouse-0.8.2-arm64.dmg)** · [Release notes and SHA-256](https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.2)
+**[Download SilkyMouse 0.8.3 preview for Apple silicon](https://github.com/Celebridge/SilkyMouse/releases/download/v0.8.3/SilkyMouse-0.8.3-arm64.dmg)** · [Release notes and SHA-256](https://github.com/Celebridge/SilkyMouse/releases/tag/v0.8.3)
 
 macOS 14+ build target · Simplified Chinese UI · Free to use · Proprietary
 
@@ -28,13 +28,15 @@ The dots show positions from 0.6 seconds of simulated movement, sampled at 160 H
 
 **Clicks use the system position.** The drawn pointer can briefly lag. Let it settle or hold the comparison key before aiming for a small target. Clicking, dragging and selection still use system coordinates. Closing settings leaves the app in the menu bar. Use 全部暂停 to pause or 退出 SilkyMouse to quit.
 
+**New in 0.8.3**　The pointer stays above more floating windows. A centered macOS permission prompt may still cover it or cause flicker. Wait for the system pointer to return or pause from the menu bar before clicking. [See the test results](TESTS.md#english)
+
 ## Pan with a middle or side button
 
-New in 0.8.2. Open **更多 → 按键抓取 → 识别按键** (More → Button panning → Detect button), keep the pointer inside the settings window and press and release your preferred mouse button. You can also select buttons 3–32 manually. The primary and secondary buttons keep their usual behavior.
+Open **更多 → 按键抓取 → 识别按键** (More → Button panning → Detect button), keep the pointer inside the settings window and press and release your preferred mouse button. You can also select buttons 3–32 manually. The primary and secondary buttons keep their usual behavior.
 
 - Global panning is off by default, with button 7 preselected. Allow Accessibility to use it. Hold the selected button and move the mouse to pan in either or both directions. A tap on the assigned button does nothing while panning is enabled.
 - The same number applies across mice. A vendor shortcut or gesture mapping may prevent a physical button from reaching macOS as a mouse button. Use a different button if needed.
-- This update fixes a delivery problem seen with a wheel utility running. If the app asks you to check permissions after an update, authorize the current SilkyMouse.app in System Settings. [On-device results](TESTS.md#english)
+- Version 0.8.2 fixed a delivery problem seen with a wheel utility running. If the app asks you to check permissions after an update, authorize the current SilkyMouse.app in System Settings. [On-device results](TESTS.md#english)
 
 ## Findings
 
